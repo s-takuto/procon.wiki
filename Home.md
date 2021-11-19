@@ -1,1 +1,18 @@
-Welcome to the procon wiki!
+# My環境設定メモ
+
+## c++の実行環境
+
+- バージョン
+  - c++14
+
+- エディタ
+  - vscode
+
+- 拡張機能
+  - C/C++
+  - C/C++ClanCommandAdapter
+  - CodeRunner
+
+- 実行方法
+  - 対象のソースコードを開いた状態で、`ctrl + alt + N` を押すと、自動でコンパイル＋実行をしてくれる。
+  - その時の実行ファイル(a.out)はソースコードと同じディレクトリ上に作成される
